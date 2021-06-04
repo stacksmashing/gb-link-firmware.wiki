@@ -8,6 +8,10 @@ You can download the latest firmware (0.1) [here.](http://stacksmashing.net/firm
 
 To install: Unplug your Raspberry Pi Pico, hold down the button, and plug it in. The Pico will appear as a mass storage device. Simply copy the firmware-0.1.uf2 file over to it and you're good to go!
 
+## I need help
+
+Please join our Discord, and join the GB LINK CABLE Support channel: https://discord.gg/EXFpdAh5pA
+
 ## Projects
 
 ### Tetris
