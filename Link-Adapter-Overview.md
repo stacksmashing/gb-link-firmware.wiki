@@ -1,5 +1,3 @@
-# GB Link Adapter Wiki
-
 Hey! Welcome to the GB Link Adapter Wiki! Here you can find some information on the link cable.
 
 ## Firmware
@@ -20,3 +18,4 @@ There's a hosted instance of the Tetris server here: https://tetris.stacksmashin
 
 The code for it can be found here: https://github.com/stacksmashing/gb-tetris-server & https://github.com/stacksmashing/gb-tetris-web
 
+More projects will come soon!
