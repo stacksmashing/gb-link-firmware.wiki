@@ -12,6 +12,11 @@ There are two videos to help you get started:
 - [Quickstart (Firmware installation, first game)](https://www.youtube.com/watch?v=E9SLZxAjcZs)
 - [Soldering the Pico onto the adapter](https://youtu.be/oQMRIQb3pFk)
 
+## Cables
+
+There are two different kinds of cables: Game Boy compatible cables (the small ones also fit into the Advance), and Game Boy Advance compatible cables. To play Game Boy games a *Game Boy* compatible link cable is required. The GBA cables have a different pinning (see 
+The original GBA cable can also be modified to act as a GB cable, resources for that can be found online.
+
 ## I need help
 
 Please join our Discord, and join the GB LINK CABLE Support channel: https://discord.gg/EXFpdAh5pA
