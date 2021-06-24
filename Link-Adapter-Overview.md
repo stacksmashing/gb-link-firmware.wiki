@@ -26,7 +26,7 @@ Please join our Discord, and join the GB LINK CABLE Support channel: https://dis
 Here are a few links to 3D printable enclosures that others have created:
 
 * https://www.thingiverse.com/thing:4893396
-* https://www.prusaprinters.org/prints/69351-case-for-online-game-boy-link-cable-by-stacksmashi#preview
+* https://www.prusaprinters.org/prints/69351-case-for-online-game-boy-link-cable-by-stacksmashi
 
 ## Projects
 
