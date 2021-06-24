@@ -1,4 +1,4 @@
-Hey! Welcome to the GB Link Adapter Wiki! Here you can find some information on the link cable.
+Hey! Welcome to the GB Link Adapter Wiki! Here you can find some information on the link cable adapter.
 
 ## Firmware
 
@@ -12,14 +12,21 @@ There are two videos to help you get started:
 - [Quickstart (Firmware installation, first game)](https://www.youtube.com/watch?v=E9SLZxAjcZs)
 - [Soldering the Pico onto the adapter](https://youtu.be/oQMRIQb3pFk)
 
-## Cables
+## Link Cables
 
-There are two different kinds of cables: Game Boy compatible cables (the small ones also fit into the Advance), and Game Boy Advance compatible cables. To play Game Boy games a *Game Boy* compatible link cable is required. The GBA cables have a different pinning (see 
-The original GBA cable can also be modified to act as a GB cable, resources for that can be found online.
+There are two different kinds of Link Cables: Game Boy compatible cables (the small ones also fit into the Advance), and Game Boy Advance compatible cables. To play Game Boy games a *Game Boy* compatible link cable is required. The GBA cables have a different pinning (but
+the original GBA cable can also be modified to act as a GB cable, resources for that can be found online).
 
-## I need help
+## Need help?
 
 Please join our Discord, and join the GB LINK CABLE Support channel: https://discord.gg/EXFpdAh5pA
+
+## Enclosures / Cases for the adapter
+
+Here are a few links to 3D printable enclosures that others have created:
+
+* https://www.thingiverse.com/thing:4893396
+* https://www.prusaprinters.org/prints/69351-case-for-online-game-boy-link-cable-by-stacksmashi#preview
 
 ## Projects
 
