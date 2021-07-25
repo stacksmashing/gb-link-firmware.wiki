@@ -37,3 +37,11 @@ There's a hosted instance of the Tetris server here: https://tetris.stacksmashin
 The code for it can be found here: https://github.com/stacksmashing/gb-tetris-server & https://github.com/stacksmashing/gb-tetris-web
 
 More projects will come soon!
+
+### Using the Game Boy as an USB gamepad
+
+This is a project by community member marian-m12l:
+
+> This firmware for the Raspberry Pi Pico makes it appear like a USB HID gamepad. It gets the inputs from GB serial link cable, thus the Game Boy must be running [this custom rom](https://github.com/marian-m12l/gb-link-gamepad-rom) sending inputs over serial.
+
+It's repository is located here: https://github.com/marian-m12l/gb-link-gamepad-firmware
