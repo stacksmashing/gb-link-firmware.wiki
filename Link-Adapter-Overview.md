@@ -45,3 +45,10 @@ This is a project by community member marian-m12l:
 > This firmware for the Raspberry Pi Pico makes it appear like a USB HID gamepad. It gets the inputs from GB serial link cable, thus the Game Boy must be running [this custom rom](https://github.com/marian-m12l/gb-link-gamepad-rom) sending inputs over serial.
 
 It's repository is located here: https://github.com/marian-m12l/gb-link-gamepad-firmware
+
+### Virtual Game Boy printer
+
+Use your computer/smartphone as a Game Boy printer.
+
+Link: printer.stacksmashing.net
+Code: https://github.com/stacksmashing/gb-link-printer
