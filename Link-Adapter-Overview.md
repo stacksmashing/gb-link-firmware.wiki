@@ -50,6 +50,6 @@ It's repository is located here: https://github.com/marian-m12l/gb-link-gamepad-
 
 Use your computer/smartphone as a Game Boy printer.
 
-Link: printer.stacksmashing.net
+Link: https://printer.stacksmashing.net
 
 Code: https://github.com/stacksmashing/gb-link-printer
