@@ -2,7 +2,7 @@ Hey! Welcome to the GB Link Adapter Wiki! Here you can find some information on 
 
 ## Firmware
 
-You can download the latest firmware (0.1) [here.](http://stacksmashing.net/firmware-0.1.uf2)
+You can download the latest firmware (0.1) [here.](https://stacksmashing.net/firmware-0.1.uf2)
 
 To install: Unplug your Raspberry Pi Pico, hold down the button, and plug it in. The Pico will appear as a mass storage device. Simply copy the firmware-0.1.uf2 file over to it and you're good to go!
 
