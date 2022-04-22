@@ -48,8 +48,19 @@ It's repository is located here: https://github.com/marian-m12l/gb-link-gamepad-
 
 ### Virtual Game Boy printer
 
-Use your computer/smartphone as a Game Boy printer.
+Use your computer/smartphone as a Game Boy printer. 
+
 
 Link: https://printer.stacksmashing.net
 
 Code: https://github.com/stacksmashing/gb-link-printer
+
+### Pokemon trading
+
+This is a project by community member Lorenzooone.
+
+You can use it to trade pokemons with the link adapter or with an emulator (bgb). You can either trade with another player or get a random pokemon from an online pool (the pokemon you send will be added to the pool).
+
+All gen1 and gen2 pokemon games are compatible.
+
+Link: https://github.com/Lorenzooone/PokemonGB_Online_Trades
