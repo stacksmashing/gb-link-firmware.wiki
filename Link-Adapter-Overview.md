@@ -55,6 +55,35 @@ Link: https://printer.stacksmashing.net
 
 Code: https://github.com/stacksmashing/gb-link-printer
 
+
+### Pico GameBoy printer
+
+Like Stacksmashing's GB Printer project above, this also emulates a Game Boy Printer and allows you save "prints" from your Game Boy games on your PC or phone. But with this project **no internet connection is needed** to save the received images on your PC or phone. Because the webinterface to download the pictures from also runs on the RasPi!
+
+Repository link: https://github.com/untoxa/pico-gb-printer
+
+
+### GBPrinterEmu
+
+A simple Game Boy Printer Emulator in Python by dj505.
+
+Repository link: https://github.com/dj505/GBPrinterEmu
+
+
+### GBPrinter-discord-bot
+
+A simple discord bot which prints an image posted in a channel on a real gameboy printer.
+
+Repository link: https://github.com/Squaresweets/GBPrinter-discord-bot
+
+
+### PC-to-GB-Printer
+
+Print images from your PC on a real Game Boy Printer.
+
+Repository link: https://github.com/kscheel/pc-to-gb-printer
+
+
 ### Pokemon trading
 
 This is a project by community member Lorenzooone.
