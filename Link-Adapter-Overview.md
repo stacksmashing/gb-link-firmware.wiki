@@ -90,6 +90,6 @@ This is a project by community member Lorenzooone.
 
 You can use it to trade pokemons with the link adapter or with an emulator (bgb). You can either trade with another player or get a random pokemon from an online pool (the pokemon you send will be added to the pool).
 
-All gen1 and gen2 pokemon games are compatible.
+All gen1, gen2 and gen3 pokemon games are compatible.
 
 Link: https://github.com/Lorenzooone/PokemonGB_Online_Trades
